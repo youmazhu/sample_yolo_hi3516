@@ -1,0 +1,36 @@
+﻿# build output
+build/
+out/
+output/
+Debug/
+Release/
+x64/
+x86/
+CMakeFiles/
+CMakeCache.txt
+
+# large binary/model/sdk files
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bin
+*.om
+*.wk
+*.onnx
+*.a
+*.so
+*.dll
+*.exe
+*.lib
+
+# temp/cache
+*.log
+*.tmp
+.cache/
+.vscode/
+
+caffe_model/yolov3.caffemodel
+
+*.caffemodel
